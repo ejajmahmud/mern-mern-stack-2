@@ -1,32 +1,19 @@
-# A simple MERN stack application
+# mern-mern-stack-2
 
-**Note** - To run this project using `docker compose`, follow the below steps.
+Hey there! This is a complete project repository featuring JavaScript.
 
-Switch to the `compose` branch to learn the
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-1. Implementation of `Dockerfile` for `client` and `server`.
-2. Run the containers using `Docker Compose`.
+## Tech Stack & Highlights
+- **Primary Tech Stack**: JavaScript
+- Zero bloat, clean directories, and fully structured.
 
-## Run it local without Docker
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
 
-### Prerequisite
-
-- Install `npm`
-
-#### Start Server:
-
-```
-cd mern/server
-npm install
-npm start
-```
-
-#### Start Client
-
-```
-cd mern/client
-npm install
-npm run dev
-```
-
-<img width="1790" alt="Screenshot 2024-08-31 at 11 07 58 PM" src="https://github.com/user-attachments/assets/f414230b-8bd6-4393-b8de-6a10444a8dfd">
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
